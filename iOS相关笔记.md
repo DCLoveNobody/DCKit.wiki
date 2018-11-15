@@ -12,4 +12,4 @@ objc_setAssociatedObject(id _Nonnull object, const void * _Nonnull key,
 - 全局常量定义小心重名，须加前缀
 - 对象`isa`指向类对象`objc_class`，类对象是个单例，在应用程序范围类，类对象只有一个实例
 - `==`比较的是指针，对象相同`hash`必然相等，`hash`相等值未必相等
-- `NSMutableArray` `NSMutableDictionary ` `NSCache` 添加对象都会使对象引用计数加一
+- `NSMutableArray` `NSMutableDictionary` `NSCache` 添加对象都会使对象引用计数加一
